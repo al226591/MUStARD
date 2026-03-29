@@ -1,0 +1,50 @@
+﻿<!DOCTYPE html>
+<!-- Indica que el documento es HTML5 -->
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<!-- lang="en" define el idioma (inglés) -->
+
+<head>
+    <meta charset="utf-8" />
+    <!-- Permite usar caracteres especiales como acentos -->
+
+    <title>MUStARD 226591</title>
+    <!-- Título de la página (aparece en la pestaña del navegador) -->
+</head>
+
+<body>
+
+    <!-- Enlace al archivo de estilos CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Contenedor principal tipo tarjeta -->
+    <div class="card">
+
+        <!-- Imagen del personaje o speaker -->
+        <img id="speaker-img" src="https://via.placeholder.com/150" alt="Speaker">
+
+        <!-- Nombre del personaje -->
+        <h2 id="speaker-name">Nombre</h2>
+
+        <!-- Texto o frase del personaje -->
+        <p id="utterance-text">Cargando frase...</p>
+
+        <!-- Botón para cargar un nuevo ejemplo -->
+        <button class="btn-next" onclick="loadNewSpeaker()">
+            Siguiente Ejemplo
+        </button>
+
+        <!-- Contenedor de la barra de progreso (timer) -->
+        <div class="timer-container">
+
+            <!-- Barra que se llenará con animación -->
+            <div id="progress-bar"></div>
+
+        </div>
+    </div>
+
+    <!-- Enlace al archivo JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
